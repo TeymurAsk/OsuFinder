@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Osu!Finder", "Osu!Finder\Osu!Finder.csproj", "{CE084105-2A28-4A0E-A85F-C9F5F29AE537}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Osu!Finder API", "Osu!Finder API\Osu!Finder API.csproj", "{2D1E24CD-DA6C-41E8-99E5-18BA8447288F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE084105-2A28-4A0E-A85F-C9F5F29AE537}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE084105-2A28-4A0E-A85F-C9F5F29AE537}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE084105-2A28-4A0E-A85F-C9F5F29AE537}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE084105-2A28-4A0E-A85F-C9F5F29AE537}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2D1E24CD-DA6C-41E8-99E5-18BA8447288F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D1E24CD-DA6C-41E8-99E5-18BA8447288F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D1E24CD-DA6C-41E8-99E5-18BA8447288F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D1E24CD-DA6C-41E8-99E5-18BA8447288F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B9AB0F7F-23E7-415D-838F-FDE113C81BC4}
+	EndGlobalSection
+EndGlobal
